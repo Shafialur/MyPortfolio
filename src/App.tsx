@@ -207,7 +207,7 @@ export function App() {
                 <article className="card" key={i}>
                   <div className="card-body">
                     <h3>{`Project ${i}`}</h3>
-                    <p>{i === 1 ? 'A sleek landing page built with semantic HTML, modern CSS, and a11y in mind.' : i === 2 ? 'Responsive dashboard UI with charts, theming, and component architecture.' : 'Design system starter with tokens, utilities, and accessible components.'}</p>
+                    <p>{i === 1 ? 'An Ecommerce website built with semantic HTML, modern CSS, and a11y in mind.' : i === 2 ? 'Responsive dashboard UI with charts, theming, and component architecture.' : 'Design system starter with tokens, utilities, and accessible components.'}</p>
                     <div className="tag-row">
                       {(i === 1 ? ['HTML','CSS','JS'] : i === 2 ? ['React','TypeScript','Charts'] : ['Design','Tokens','A11y']).map(t => (<span className="tag" key={t}>{t}</span>))}
                     </div>
